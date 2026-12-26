@@ -19,11 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Scope note: this license applies to the patch/modifications made for the
-community fix (Gemini December 2026 "islands" UI support, readable rewrite of
-src/content.js, coexistence tweaks, documentation and tests). It does not
-relicense the original extension code, icons or locale strings, which remain
-the property of their original author (tinysoft.online). See NOTICE.md.
