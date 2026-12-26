@@ -1,0 +1,38 @@
+{
+  "extensionDescription": {
+    "message": "Gemini 답변을 Markdown으로 내보냅니다. 인용 및 수학 공식 지원."
+  },
+  "extensionName": {
+    "message": "Gemini Deep Research 내보내기 (Markdown) — 커뮤니티 수정판"
+  },
+  "mdSourcesHeading": {
+    "message": "출처"
+  },
+  "menuCopyMarkdown": {
+    "message": "Markdown 복사"
+  },
+  "menuDownloadMarkdown": {
+    "message": "Markdown 다운로드"
+  },
+  "menuIncludeSources": {
+    "message": "출처 포함"
+  },
+  "menuMoreOptions": {
+    "message": "추가 옵션"
+  },
+  "toastCopied": {
+    "message": "클립보드에 복사되었습니다"
+  },
+  "toastError": {
+    "message": "내보내기 실패: "
+  },
+  "toastExported": {
+    "message": "내보내기 완료: "
+  },
+  "toastNoAnswer": {
+    "message": "답변을 찾을 수 없습니다. 먼저 내용을 선택하세요."
+  },
+  "toastNoLocate": {
+    "message": "답변 내용을 찾을 수 없습니다"
+  }
+}

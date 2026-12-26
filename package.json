@@ -1,0 +1,13 @@
+{
+  "name": "gemini-deep-research-exporter-fixed",
+  "version": "0.2.1",
+  "private": true,
+  "description": "Unofficial community patch for Gemini Deep Research Exporter (Markdown): restores Deep Research export on Gemini's December 2026 islands UI.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/content.test.js"
+  },
+  "devDependencies": {
+    "jsdom": "^29.1.1"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "extensionDescription": {
+    "message": "Gemini の回答を Markdown としてエクスポートします。引用や数式もサポートしています。"
+  },
+  "extensionName": {
+    "message": "Gemini Deep Research エクスポーター (Markdown) — コミュニティ修正版"
+  },
+  "mdSourcesHeading": {
+    "message": "出典"
+  },
+  "menuCopyMarkdown": {
+    "message": "Markdown をコピー"
+  },
+  "menuDownloadMarkdown": {
+    "message": "Markdown をダウンロード"
+  },
+  "menuIncludeSources": {
+    "message": "引用元を含める"
+  },
+  "menuMoreOptions": {
+    "message": "その他のオプション"
+  },
+  "toastCopied": {
+    "message": "クリップボードにコピーしました"
+  },
+  "toastError": {
+    "message": "エクスポート失敗: "
+  },
+  "toastExported": {
+    "message": "エクスポート完了: "
+  },
+  "toastNoAnswer": {
+    "message": "回答が見つかりません。まず内容を選択してください。"
+  },
+  "toastNoLocate": {
+    "message": "回答内容を特定できません"
+  }
+}

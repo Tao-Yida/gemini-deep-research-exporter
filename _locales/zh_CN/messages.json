@@ -1,0 +1,38 @@
+{
+  "extensionDescription": {
+    "message": "一键导出 Gemini 深度研究回答为 Markdown，支持引用链接和数学公式。"
+  },
+  "extensionName": {
+    "message": "Gemini 深度研究导出器 (Markdown) 修复版"
+  },
+  "mdSourcesHeading": {
+    "message": "参考来源"
+  },
+  "menuCopyMarkdown": {
+    "message": "复制 Markdown"
+  },
+  "menuDownloadMarkdown": {
+    "message": "下载 Markdown"
+  },
+  "menuIncludeSources": {
+    "message": "包含参考来源"
+  },
+  "menuMoreOptions": {
+    "message": "更多选项"
+  },
+  "toastCopied": {
+    "message": "已复制 Markdown 到剪贴板"
+  },
+  "toastError": {
+    "message": "导出失败: "
+  },
+  "toastExported": {
+    "message": "已导出 Markdown: "
+  },
+  "toastNoAnswer": {
+    "message": "未找到回答，请先选择要导出的内容"
+  },
+  "toastNoLocate": {
+    "message": "无法定位回答内容"
+  }
+}

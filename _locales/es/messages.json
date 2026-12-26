@@ -1,0 +1,38 @@
+{
+  "extensionDescription": {
+    "message": "Exporta las respuestas de Gemini como Markdown con citas y soporte matemático."
+  },
+  "extensionName": {
+    "message": "Exportador de Gemini Deep Research (Markdown) — Community Fix"
+  },
+  "mdSourcesHeading": {
+    "message": "Fuentes"
+  },
+  "menuCopyMarkdown": {
+    "message": "Copiar Markdown"
+  },
+  "menuDownloadMarkdown": {
+    "message": "Descargar Markdown"
+  },
+  "menuIncludeSources": {
+    "message": "Incluir fuentes"
+  },
+  "menuMoreOptions": {
+    "message": "Más opciones"
+  },
+  "toastCopied": {
+    "message": "Copiado al portapapeles"
+  },
+  "toastError": {
+    "message": "Error al exportar: "
+  },
+  "toastExported": {
+    "message": "Markdown exportado: "
+  },
+  "toastNoAnswer": {
+    "message": "No se encontró respuesta. Seleccione el contenido primero."
+  },
+  "toastNoLocate": {
+    "message": "No se pudo localizar el contenido de la respuesta"
+  }
+}
